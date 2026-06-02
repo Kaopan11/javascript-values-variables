@@ -2,12 +2,12 @@
 50 + 12; // Expression
 
 //Exercise #4: What is Expression Start coding here
-130 + 300;
+console.log(130 + 300);    // Expression
 let zero = 1000 - 1000;
-20 * 120;
-1000 / 2;
-typeof true;
+console.log(20 * 120);    // Expression
+console.log(1000 / 2);    // Expression
+console.log(typeof true); // Expression
 let name = "John";
-3 > 5;
-10 == 100;
-200;
+console.log(3 > 5);       // Expression
+console.log(10 == 100);   // Expression
+console.log(200);         // Expression
